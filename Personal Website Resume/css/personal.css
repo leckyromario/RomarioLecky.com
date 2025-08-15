@@ -1,0 +1,83 @@
+head, header{
+    margin: auto;
+    padding: 10px;
+    border: 10px;
+    background-color:wheat;
+   }
+
+   body{
+    background-image: url(../Picture/IMG_3544.JPG);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    /* Paragraph Editing (letters on the screen) */
+    font-weight: bolder;
+    color: black;
+    margin-top: 0%;
+    padding-left: 0%;
+    
+   }
+   p {
+    font-size: 14px;/* This is to make the paragraph smaller*/
+    line-height: 20px;/*This is the spaces between the lines*/
+    max-width: 500px; /*This aligns the paragraph*/
+
+
+   }
+
+   .navbar{ /* This is the links (About Me and Qualifications)*/
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   list-style: none;
+   padding: 10px;
+   margin-right: -10px;
+   margin-left: -10px;
+   margin-bottom: 5%;/* This is the space between the navbar and the body*/
+   background-color: black;
+
+   }
+   .navbar ul{
+    background-color: black;
+    padding: 200px;
+    margin: 200px;
+    overflow: hidden;
+   }
+   .logo i{   /* mini web developer (under Romario Lecky)*/
+    color: whitesmoke;
+    margin: 100px; 
+    padding: 0%;
+
+   }
+   
+
+   .logo h1 {     /*Romario Lecky logo*/
+    margin: 0;
+    padding: 0%;
+    font-size: 2em;
+    color: whitesmoke; 
+    background-color: black;
+
+   }
+   .nav-items{
+    display:flex;
+    gap: 25px; /*Space between links*/
+
+   }
+   .nav-items a{
+    text-decoration: wavy;
+    color: whitesmoke;
+    font-weight: 500;
+    font-size: large;
+
+   }
+   .nav-items{ /* This is the clickable links leading to my social media*/
+        width: 20px;
+        height: 20px;
+        vertical-align: middle;
+        margin-right: 200px;
+        padding-right: 200px;
+   }
+   
